@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="486" viewBox="0 0 640 486" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="486" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="485" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">不同年度税费对应的连续保证金（美元）</text>
+  <line x1="76" x2="612" y1="376.0" y2="376.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="381.0" font-size="16" fill="#6f6d85" text-anchor="end">0K</text>
+  <line x1="76" x2="612" y1="306.0" y2="306.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="311.0" font-size="16" fill="#6f6d85" text-anchor="end">125K</text>
+  <line x1="76" x2="612" y1="236.0" y2="236.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="241.0" font-size="16" fill="#6f6d85" text-anchor="end">250K</text>
+  <line x1="76" x2="612" y1="166.0" y2="166.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="171.0" font-size="16" fill="#6f6d85" text-anchor="end">375K</text>
+  <line x1="76" x2="612" y1="96.0" y2="96.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="101.0" font-size="16" fill="#6f6d85" text-anchor="end">500K</text>
+  <rect x="97.6" y="348.0" width="60.0" height="28.0" rx="6" fill="#ff3d8b"/><text x="127.6" y="339.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">50K</text>
+  <rect x="204.8" y="342.4" width="60.0" height="33.6" rx="6" fill="#ff3d8b"/><text x="234.8" y="333.4" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">60K</text>
+  <rect x="312.0" y="320.0" width="60.0" height="56.0" rx="6" fill="#ff3d8b"/><text x="342.0" y="311.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">100K</text>
+  <rect x="419.2" y="264.0" width="60.0" height="112.0" rx="6" fill="#ff3d8b"/><text x="449.2" y="255.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">200K</text>
+  <rect x="526.4" y="96.0" width="60.0" height="280.0" rx="6" fill="#ff3d8b"/><text x="556.4" y="87.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">500K</text>
+  <text x="129.6" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">20 万美元</text>
+  <text x="236.8" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">55 万美元</text>
+  <text x="344.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">95 万美元</text>
+  <text x="451.2" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">150 万美元</text>
+  <text x="558.4" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">420 万美元</text>
+  <text x="32" y="446" font-size="15" fill="#6f6d85">按 CBP《How CBP Sets Bond Amounts》（2024 年 2 月）公式计算：过去 12 个月税</text>
+  <text x="32" y="466" font-size="15" fill="#6f6d85">费 × 10%，最低 5 万美元，向上取整。</text>
+</svg>
