@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="356" viewBox="0 0 640 356" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="356" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="355" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">FDA 预先通知：最短提前时间（小时）</text>
+  <text x="70.0" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">公路</text>
+  <rect x="84.0" y="94" width="115.0" height="24" rx="6" fill="#ff3d8b"/><text x="209.0" y="112" font-size="18" font-weight="600" fill="#f4f2fb">2 h</text>
+  <text x="70.0" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">铁路</text>
+  <rect x="84.0" y="146" width="230.0" height="24" rx="6" fill="#ff3d8b"/><text x="324.0" y="164" font-size="18" font-weight="600" fill="#f4f2fb">4 h</text>
+  <text x="70.0" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">空运</text>
+  <rect x="84.0" y="198" width="230.0" height="24" rx="6" fill="#ff3d8b"/><text x="324.0" y="216" font-size="18" font-weight="600" fill="#f4f2fb">4 h</text>
+  <text x="70.0" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">海运</text>
+  <rect x="84.0" y="250" width="460.0" height="24" rx="6" fill="#ff3d8b"/><text x="554.0" y="268" font-size="18" font-weight="600" fill="#f4f2fb">8 h</text>
+  <text x="32" y="316" font-size="15" fill="#6f6d85">来源：21 CFR 1.279(a)，eCFR（截至 2026 年 11 月现行版本）。时间从 FDA 确认通</text>
+  <text x="32" y="336" font-size="15" fill="#6f6d85">知时起算。</text>
+</svg>
