@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="626" viewBox="0 0 640 626" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="626" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="625" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">Amazon promotion fees by promotion sales</text>
+  <rect x="32" y="84" width="14" height="14" rx="3" fill="#ff3d8b"/><text x="54" y="96" font-size="17" fill="#a3a1b8">Coupon</text>
+  <rect x="135.12" y="84" width="14" height="14" rx="3" fill="#8b6cff"/><text x="157.12" y="96" font-size="17" fill="#a3a1b8">1-day deal</text>
+  <rect x="268.16" y="84" width="14" height="14" rx="3" fill="#2ee6d6"/><text x="290.16" y="96" font-size="17" fill="#a3a1b8">7-day Best Deal</text>
+  <text x="136.24" y="172" font-size="18" fill="#d9d6e6" text-anchor="end">$2K sales</text>
+  <rect x="150.24" y="124" width="2.7" height="24" rx="6" fill="#ff3d8b"/><text x="162.9" y="142" font-size="18" font-weight="600" fill="#f4f2fb">$55</text>
+  <rect x="150.24" y="154" width="4.4" height="24" rx="6" fill="#8b6cff"/><text x="164.7" y="172" font-size="18" font-weight="600" fill="#f4f2fb">$90</text>
+  <rect x="150.24" y="184" width="25.1" height="24" rx="6" fill="#2ee6d6"/><text x="185.3" y="202" font-size="18" font-weight="600" fill="#f4f2fb">$510</text>
+  <text x="136.24" y="284" font-size="18" fill="#d9d6e6" text-anchor="end">$10K sales</text>
+  <rect x="150.24" y="236" width="12.6" height="24" rx="6" fill="#ff3d8b"/><text x="172.8" y="254" font-size="18" font-weight="600" fill="#f4f2fb">$255</text>
+  <rect x="150.24" y="266" width="8.4" height="24" rx="6" fill="#8b6cff"/><text x="168.6" y="284" font-size="18" font-weight="600" fill="#f4f2fb">$170</text>
+  <rect x="150.24" y="296" width="29.0" height="24" rx="6" fill="#2ee6d6"/><text x="189.3" y="314" font-size="18" font-weight="600" fill="#f4f2fb">$590</text>
+  <text x="136.24" y="396" font-size="18" fill="#d9d6e6" text-anchor="end">$50K sales</text>
+  <rect x="150.24" y="348" width="61.8" height="24" rx="6" fill="#ff3d8b"/><text x="222.0" y="366" font-size="18" font-weight="600" fill="#f4f2fb">$1,255</text>
+  <rect x="150.24" y="378" width="28.1" height="24" rx="6" fill="#8b6cff"/><text x="188.3" y="396" font-size="18" font-weight="600" fill="#f4f2fb">$570</text>
+  <rect x="150.24" y="408" width="48.7" height="24" rx="6" fill="#2ee6d6"/><text x="209.0" y="426" font-size="18" font-weight="600" fill="#f4f2fb">$990</text>
+  <text x="136.24" y="508" font-size="18" fill="#d9d6e6" text-anchor="end">$250K sales</text>
+  <rect x="150.24" y="460" width="307.9" height="24" rx="6" fill="#ff3d8b"/><text x="468.1" y="478" font-size="18" font-weight="600" fill="#f4f2fb">$6,255</text>
+  <rect x="150.24" y="490" width="101.9" height="24" rx="6" fill="#8b6cff"/><text x="262.1" y="508" font-size="18" font-weight="600" fill="#f4f2fb">$2,070</text>
+  <rect x="150.24" y="520" width="122.6" height="24" rx="6" fill="#2ee6d6"/><text x="282.8" y="538" font-size="18" font-weight="600" fill="#f4f2fb">$2,490</text>
+  <text x="32" y="586" font-size="15" fill="#6f6d85">Calculation: coupon $5 + 2.5% of sales; deal $70/day + 1% (capped at $2,000)</text>
+  <text x="32" y="606" font-size="15" fill="#6f6d85">per Amazon&#x27;s fee announcement (effective Jun 2, 2025)</text>
+</svg>
