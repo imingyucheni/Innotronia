@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/?lang=zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/" />
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,6 +26,24 @@
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/ustr-section-301-overcapacity-tariffs-14-economies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/ustr-section-301-overcapacity-tariffs-14-economies.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/ustr-section-301-overcapacity-tariffs-14-economies.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/ustr-section-301-overcapacity-tariffs-14-economies.html" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/amazon-fba-capacity-limits-capacity-manager-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/amazon-fba-capacity-limits-capacity-manager-guide.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/amazon-fba-capacity-limits-capacity-manager-guide.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/amazon-fba-capacity-limits-capacity-manager-guide.html" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://innotronia.com/insights/cbp-foreign-importer-of-record-rule-ctpat-january-2027.html</loc>
