@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="486" viewBox="0 0 640 486" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="486" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="485" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">被搁置的 IEEPA 退税（百万美元）</text>
+  <line x1="76" x2="612" y1="376.0" y2="376.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="381.0" font-size="16" fill="#6f6d85" text-anchor="end">0M</text>
+  <line x1="76" x2="612" y1="306.0" y2="306.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="311.0" font-size="16" fill="#6f6d85" text-anchor="end">375M</text>
+  <line x1="76" x2="612" y1="236.0" y2="236.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="241.0" font-size="16" fill="#6f6d85" text-anchor="end">750M</text>
+  <line x1="76" x2="612" y1="166.0" y2="166.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="171.0" font-size="16" fill="#6f6d85" text-anchor="end">1,125M</text>
+  <line x1="76" x2="612" y1="96.0" y2="96.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="101.0" font-size="16" fill="#6f6d85" text-anchor="end">1,500M</text>
+  <rect x="133.3" y="133.3" width="60.0" height="242.7" rx="6" fill="#ff3d8b"/><text x="163.3" y="124.3" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">1,300M</text>
+  <rect x="312.0" y="238.4" width="60.0" height="137.6" rx="6" fill="#ff3d8b"/><text x="342.0" y="229.4" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">737M</text>
+  <rect x="490.7" y="255.3" width="60.0" height="120.7" rx="6" fill="#ff3d8b"/><text x="520.7" y="246.3" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">646M</text>
+  <text x="165.3" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">9 月 11 日数据</text>
+  <text x="344.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">11 月 5 日数据</text>
+  <text x="522.7" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">12 月报告</text>
+  <text x="32" y="446" font-size="15" fill="#6f6d85">来源：CBP 向国际贸易法院的报告，经 C.H. Robinson（9/17）、GEODIS（11/10）、</text>
+  <text x="32" y="466" font-size="15" fill="#6f6d85">Customs &amp; International Trade Law（2026/12/4）转述</text>
+</svg>

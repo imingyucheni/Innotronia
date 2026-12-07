@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="340" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="339" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">Active US customs brokers by CTPAT</text>
+  <text x="32" y="94" font-size="28" font-weight="700" fill="#f4f2fb">status</text>
+  <text x="218.3200000000001" y="148" font-size="18" fill="#d9d6e6" text-anchor="end">Not CTPAT-validated</text>
+  <rect x="232.3200000000001" y="130" width="303.9" height="24" rx="6" fill="#ff3d8b"/><text x="546.2" y="148" font-size="18" font-weight="600" fill="#f4f2fb">78%</text>
+  <text x="218.3200000000001" y="200" font-size="18" fill="#d9d6e6" text-anchor="end">CTPAT-validated</text>
+  <rect x="232.3200000000001" y="182" width="81.8" height="24" rx="6" fill="#ff3d8b"/><text x="324.1" y="200" font-size="18" font-weight="600" fill="#f4f2fb">21%</text>
+  <text x="218.3200000000001" y="252" font-size="18" fill="#d9d6e6" text-anchor="end">CTPAT-certified only</text>
+  <rect x="232.3200000000001" y="234" width="3.9" height="24" rx="6" fill="#ff3d8b"/><text x="246.2" y="252" font-size="18" font-weight="600" fill="#f4f2fb">1%</text>
+  <text x="32" y="300" font-size="15" fill="#6f6d85">Source: CBP interim final rule, Federal Register, Nov 6, 2026 (brokers filing</text>
+  <text x="32" y="320" font-size="15" fill="#6f6d85">entry summaries Oct 2020–Feb 2026)</text>
+</svg>
