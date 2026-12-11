@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="516" viewBox="0 0 640 516" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="516" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="515" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">Drewry 40 尺柜即期运价：2025 与 2026 对比</text>
+  <rect x="32" y="84" width="14" height="14" rx="3" fill="#ff3d8b"/><text x="54" y="96" font-size="17" fill="#a3a1b8">2025 年 12 月初</text>
+  <rect x="202.44" y="84" width="14" height="14" rx="3" fill="#8b6cff"/><text x="224.44" y="96" font-size="17" fill="#a3a1b8">2026 年 12 月 3 日</text>
+  <line x1="76" x2="612" y1="406.0" y2="406.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="411.0" font-size="16" fill="#6f6d85" text-anchor="end">$0</text>
+  <line x1="76" x2="612" y1="336.0" y2="336.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="341.0" font-size="16" fill="#6f6d85" text-anchor="end">$2,000</text>
+  <line x1="76" x2="612" y1="266.0" y2="266.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="271.0" font-size="16" fill="#6f6d85" text-anchor="end">$4,000</text>
+  <line x1="76" x2="612" y1="196.0" y2="196.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="201.0" font-size="16" fill="#6f6d85" text-anchor="end">$6,000</text>
+  <line x1="76" x2="612" y1="126.0" y2="126.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="131.0" font-size="16" fill="#6f6d85" text-anchor="end">$8,000</text>
+  <rect x="102.8" y="338.6" width="58.5" height="67.4" rx="6" fill="#ff3d8b"/><text x="132.1" y="329.6" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$1,927</text>
+  <rect x="165.3" y="255.2" width="58.5" height="150.8" rx="6" fill="#8b6cff"/><text x="194.6" y="246.2" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$4,308</text>
+  <rect x="281.5" y="327.0" width="58.5" height="79.0" rx="6" fill="#ff3d8b"/><text x="310.7" y="318.0" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$2,256</text>
+  <rect x="344.0" y="171.6" width="58.5" height="234.4" rx="6" fill="#8b6cff"/><text x="373.3" y="162.6" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$6,696</text>
+  <rect x="460.1" y="304.7" width="58.5" height="101.3" rx="6" fill="#ff3d8b"/><text x="489.4" y="295.7" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$2,895</text>
+  <rect x="522.7" y="146.8" width="58.5" height="259.2" rx="6" fill="#8b6cff"/><text x="551.9" y="137.8" font-size="13" font-weight="600" fill="#f4f2fb" text-anchor="middle">$7,405</text>
+  <text x="165.3" y="432" font-size="16" fill="#a3a1b8" text-anchor="middle">WCI 综合指数</text>
+  <text x="344.0" y="432" font-size="16" fill="#a3a1b8" text-anchor="middle">上海—洛杉矶</text>
+  <text x="522.7" y="432" font-size="16" fill="#a3a1b8" text-anchor="middle">上海—纽约</text>
+  <text x="32" y="476" font-size="15" fill="#6f6d85">来源：Drewry 世界集装箱指数（2026 年 12 月 3 日；2025 年 12 月初数据经</text>
+  <text x="32" y="496" font-size="15" fill="#6f6d85">Hellenic Shipping News 2025/12/6 转载）</text>
+</svg>

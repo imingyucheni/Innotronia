@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="408" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="407" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">Example landed cost per unit ($)</text>
+  <text x="202.48000000000008" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">Product (FOB)</text>
+  <rect x="216.48000000000008" y="94" width="327.5" height="24" rx="6" fill="#ff3d8b"/><text x="554.0" y="112" font-size="18" font-weight="600" fill="#f4f2fb">$10.00</text>
+  <text x="202.48000000000008" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">Ocean freight</text>
+  <rect x="216.48000000000008" y="146" width="106.8" height="24" rx="6" fill="#ff3d8b"/><text x="333.3" y="164" font-size="18" font-weight="600" fill="#f4f2fb">$3.26</text>
+  <text x="202.48000000000008" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">Duty (10% example)</text>
+  <rect x="216.48000000000008" y="198" width="32.8" height="24" rx="6" fill="#ff3d8b"/><text x="259.2" y="216" font-size="18" font-weight="600" fill="#f4f2fb">$1.00</text>
+  <text x="202.48000000000008" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">MPF</text>
+  <rect x="216.48000000000008" y="250" width="2.0" height="24" rx="6" fill="#ff3d8b"/><text x="228.5" y="268" font-size="18" font-weight="600" fill="#f4f2fb">$0.03</text>
+  <text x="202.48000000000008" y="320" font-size="18" fill="#d9d6e6" text-anchor="end">HMF</text>
+  <rect x="216.48000000000008" y="302" width="2.0" height="24" rx="6" fill="#ff3d8b"/><text x="228.5" y="320" font-size="18" font-weight="600" fill="#f4f2fb">$0.01</text>
+  <text x="32" y="368" font-size="15" fill="#6f6d85">Calculation: 2,000 units, $20,000 FOB, one 40ft container at $6,523 (Drewry</text>
+  <text x="32" y="388" font-size="15" fill="#6f6d85">Shanghai–LA, Dec 10, 2026); MPF 0.3464% and HMF 0.125% per CBP</text>
+</svg>
