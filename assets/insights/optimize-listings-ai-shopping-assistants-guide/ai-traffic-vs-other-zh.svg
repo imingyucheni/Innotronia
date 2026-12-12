@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="408" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="407" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">网一：AI 引流访客与其他流量对比</text>
+  <text x="178.0" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">每次访问收入</text>
+  <rect x="192.0" y="94" width="302.1" height="24" rx="6" fill="#ff3d8b"/><text x="504.1" y="112" font-size="18" font-weight="600" fill="#f4f2fb">103%</text>
+  <text x="178.0" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">浏览时长</text>
+  <rect x="192.0" y="146" width="275.7" height="24" rx="6" fill="#ff3d8b"/><text x="477.7" y="164" font-size="18" font-weight="600" fill="#f4f2fb">94%</text>
+  <text x="178.0" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">转化率</text>
+  <rect x="192.0" y="198" width="211.2" height="24" rx="6" fill="#ff3d8b"/><text x="413.2" y="216" font-size="18" font-weight="600" fill="#f4f2fb">72%</text>
+  <text x="178.0" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">加购率</text>
+  <rect x="192.0" y="250" width="196.5" height="24" rx="6" fill="#ff3d8b"/><text x="398.5" y="268" font-size="18" font-weight="600" fill="#f4f2fb">67%</text>
+  <text x="178.0" y="320" font-size="18" fill="#d9d6e6" text-anchor="end">每次访问浏览页数</text>
+  <rect x="192.0" y="302" width="137.9" height="24" rx="6" fill="#ff3d8b"/><text x="339.9" y="320" font-size="18" font-weight="600" fill="#f4f2fb">47%</text>
+  <text x="32" y="368" font-size="15" fill="#6f6d85">来源：Adobe Analytics，美国零售网站，2026 年网一（11 月 30 日）；2026 年 12</text>
+  <text x="32" y="388" font-size="15" fill="#6f6d85">月 1 日发布</text>
+</svg>
