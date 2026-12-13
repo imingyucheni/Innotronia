@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="486" viewBox="0 0 640 486" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="486" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="485" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">8.40 美元退货面单占商品售价的比例</text>
+  <line x1="76" x2="612" y1="376.0" y2="376.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="381.0" font-size="16" fill="#6f6d85" text-anchor="end">0%</text>
+  <line x1="76" x2="612" y1="306.0" y2="306.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="311.0" font-size="16" fill="#6f6d85" text-anchor="end">20%</text>
+  <line x1="76" x2="612" y1="236.0" y2="236.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="241.0" font-size="16" fill="#6f6d85" text-anchor="end">40%</text>
+  <line x1="76" x2="612" y1="166.0" y2="166.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="171.0" font-size="16" fill="#6f6d85" text-anchor="end">60%</text>
+  <line x1="76" x2="612" y1="96.0" y2="96.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="101.0" font-size="16" fill="#6f6d85" text-anchor="end">80%</text>
+  <rect x="111.0" y="131.0" width="60.0" height="245.0" rx="6" fill="#ff3d8b"/><text x="141.0" y="122.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">70%</text>
+  <rect x="245.0" y="229.0" width="60.0" height="147.0" rx="6" fill="#ff3d8b"/><text x="275.0" y="220.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">42%</text>
+  <rect x="379.0" y="302.5" width="60.0" height="73.5" rx="6" fill="#ff3d8b"/><text x="409.0" y="293.5" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">21%</text>
+  <rect x="513.0" y="339.2" width="60.0" height="36.8" rx="6" fill="#ff3d8b"/><text x="543.0" y="330.2" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">10%</text>
+  <text x="143.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">12 美元商品</text>
+  <text x="277.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">20 美元商品</text>
+  <text x="411.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">40 美元商品</text>
+  <text x="545.0" y="402" font-size="16" fill="#a3a1b8" text-anchor="middle">80 美元商品</text>
+  <text x="32" y="446" font-size="15" fill="#6f6d85">计算：8.40 美元 ÷ 售价；8.40 美元为 USPS 公布的 Ground Advantage 零售起价，商</text>
+  <text x="32" y="466" font-size="15" fill="#6f6d85">业价通常更低。</text>
+</svg>
