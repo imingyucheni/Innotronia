@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="284" viewBox="0 0 640 284" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="284" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="283" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">Why shoppers pick an appliance retailer</text>
+  <text x="203.92000000000007" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">Competitive pricing</text>
+  <rect x="217.92000000000007" y="94" width="307.8" height="24" rx="6" fill="#ff3d8b"/><text x="535.7" y="112" font-size="18" font-weight="600" fill="#f4f2fb">47.2%</text>
+  <text x="203.92000000000007" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">Product selection</text>
+  <rect x="217.92000000000007" y="146" width="236.1" height="24" rx="6" fill="#ff3d8b"/><text x="464.0" y="164" font-size="18" font-weight="600" fill="#f4f2fb">36.2%</text>
+  <text x="203.92000000000007" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">Store location</text>
+  <rect x="217.92000000000007" y="198" width="180.0" height="24" rx="6" fill="#ff3d8b"/><text x="407.9" y="216" font-size="18" font-weight="600" fill="#f4f2fb">27.6%</text>
+  <text x="32" y="264" font-size="15" fill="#6f6d85">Source: OpenBrand consumer survey, as reported by TheStreet (Dec 13, 2026)</text>
+</svg>

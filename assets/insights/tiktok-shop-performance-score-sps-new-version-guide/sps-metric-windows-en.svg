@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="564" viewBox="0 0 640 564" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="564" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="563" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">SPS metric look-back windows (days)</text>
+  <text x="258" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">Negative Review Rate</text>
+  <rect x="272" y="94" width="244.8" height="24" rx="6" fill="#ff3d8b"/><text x="526.8" y="112" font-size="18" font-weight="600" fill="#f4f2fb">90</text>
+  <text x="258" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">Non-Buyer Fault Return Rate</text>
+  <rect x="272" y="146" width="244.8" height="24" rx="6" fill="#ff3d8b"/><text x="526.8" y="164" font-size="18" font-weight="600" fill="#f4f2fb">90</text>
+  <text x="258" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">After-Sales Handling Time</text>
+  <rect x="272" y="198" width="163.2" height="24" rx="6" fill="#ff3d8b"/><text x="445.2" y="216" font-size="18" font-weight="600" fill="#f4f2fb">60</text>
+  <text x="258" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">IM Dissatisfaction Rate</text>
+  <rect x="272" y="250" width="163.2" height="24" rx="6" fill="#ff3d8b"/><text x="445.2" y="268" font-size="18" font-weight="600" fill="#f4f2fb">60</text>
+  <text x="258" y="320" font-size="18" fill="#d9d6e6" text-anchor="end">Dispatch Time</text>
+  <rect x="272" y="302" width="81.6" height="24" rx="6" fill="#ff3d8b"/><text x="363.6" y="320" font-size="18" font-weight="600" fill="#f4f2fb">30</text>
+  <text x="258" y="372" font-size="18" fill="#d9d6e6" text-anchor="end">Transit Time</text>
+  <rect x="272" y="354" width="81.6" height="24" rx="6" fill="#ff3d8b"/><text x="363.6" y="372" font-size="18" font-weight="600" fill="#f4f2fb">30</text>
+  <text x="258" y="424" font-size="18" fill="#d9d6e6" text-anchor="end">Seller Fault Cancellation</text>
+  <rect x="272" y="406" width="81.6" height="24" rx="6" fill="#ff3d8b"/><text x="363.6" y="424" font-size="18" font-weight="600" fill="#f4f2fb">30</text>
+  <text x="258" y="476" font-size="18" fill="#d9d6e6" text-anchor="end">Free Shipping Coverage</text>
+  <rect x="272" y="458" width="19.0" height="24" rx="6" fill="#ff3d8b"/><text x="301.0" y="476" font-size="18" font-weight="600" fill="#f4f2fb">7</text>
+  <text x="32" y="524" font-size="15" fill="#6f6d85">Source: TikTok Shop Seller University (US), Introduction to Shop</text>
+  <text x="32" y="544" font-size="15" fill="#6f6d85">Performance Score New Version, updated Dec 10, 2026</text>
+</svg>
