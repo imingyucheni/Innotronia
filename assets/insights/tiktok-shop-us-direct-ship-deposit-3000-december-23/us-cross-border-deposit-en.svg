@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="502" viewBox="0 0 640 502" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="502" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="501" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">TikTok Shop US cross-border base</text>
+  <text x="32" y="94" font-size="28" font-weight="700" fill="#f4f2fb">deposit</text>
+  <line x1="76" x2="612" y1="412.0" y2="412.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="417.0" font-size="16" fill="#6f6d85" text-anchor="end">$0</text>
+  <line x1="76" x2="612" y1="342.0" y2="342.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="347.0" font-size="16" fill="#6f6d85" text-anchor="end">$750</text>
+  <line x1="76" x2="612" y1="272.0" y2="272.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="277.0" font-size="16" fill="#6f6d85" text-anchor="end">$1,500</text>
+  <line x1="76" x2="612" y1="202.0" y2="202.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="207.0" font-size="16" fill="#6f6d85" text-anchor="end">$2,250</text>
+  <line x1="76" x2="612" y1="132.0" y2="132.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="137.0" font-size="16" fill="#6f6d85" text-anchor="end">$3,000</text>
+  <rect x="133.3" y="365.3" width="60.0" height="46.7" rx="6" fill="#ff3d8b"/><text x="163.3" y="356.3" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">$500</text>
+  <rect x="312.0" y="272.0" width="60.0" height="140.0" rx="6" fill="#ff3d8b"/><text x="342.0" y="263.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">$1,500</text>
+  <rect x="490.7" y="132.0" width="60.0" height="280.0" rx="6" fill="#ff3d8b"/><text x="520.7" y="123.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">$3,000</text>
+  <text x="165.3" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">Before Dec 15, 2025</text>
+  <text x="344.0" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">From Dec 15, 2025</text>
+  <text x="522.7" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">Direct ship, Dec 23,</text>
+  <text x="522.7" y="457" font-size="16" fill="#a3a1b8" text-anchor="middle">2026</text>
+  <text x="32" y="482" font-size="15" fill="#6f6d85">Sources: Cifnews (Dec 9, 2025); Ebrun and EcomCrew (Dec 14, 2026)</text>
+</svg>
