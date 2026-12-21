@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="544" viewBox="0 0 640 544" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="544" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="543" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">2026 年 11 月各品类销售同比</text>
+  <text x="160.0" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">无店铺零售商</text>
+  <rect x="174.0" y="94" width="360.8" height="24" rx="6" fill="#ff3d8b"/><text x="544.8" y="112" font-size="18" font-weight="600" fill="#f4f2fb">11.7%</text>
+  <text x="160.0" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">体育用品与爱好</text>
+  <rect x="174.0" y="146" width="326.8" height="24" rx="6" fill="#ff3d8b"/><text x="510.8" y="164" font-size="18" font-weight="600" fill="#f4f2fb">10.6%</text>
+  <text x="160.0" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">电子与家电</text>
+  <rect x="174.0" y="198" width="271.3" height="24" rx="6" fill="#ff3d8b"/><text x="455.3" y="216" font-size="18" font-weight="600" fill="#f4f2fb">8.8%</text>
+  <text x="160.0" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">其他零售店</text>
+  <rect x="174.0" y="250" width="255.9" height="24" rx="6" fill="#ff3d8b"/><text x="439.9" y="268" font-size="18" font-weight="600" fill="#f4f2fb">8.3%</text>
+  <text x="160.0" y="320" font-size="18" fill="#d9d6e6" text-anchor="end">服装与配饰</text>
+  <rect x="174.0" y="302" width="148.0" height="24" rx="6" fill="#ff3d8b"/><text x="332.0" y="320" font-size="18" font-weight="600" fill="#f4f2fb">4.8%</text>
+  <text x="160.0" y="372" font-size="18" fill="#d9d6e6" text-anchor="end">综合商品店</text>
+  <rect x="174.0" y="354" width="107.9" height="24" rx="6" fill="#ff3d8b"/><text x="291.9" y="372" font-size="18" font-weight="600" fill="#f4f2fb">3.5%</text>
+  <text x="160.0" y="424" font-size="18" fill="#d9d6e6" text-anchor="end">家具与家居</text>
+  <rect x="174.0" y="406" width="107.9" height="24" rx="6" fill="#ff3d8b"/><text x="291.9" y="424" font-size="18" font-weight="600" fill="#f4f2fb">3.5%</text>
+  <text x="160.0" y="476" font-size="18" fill="#d9d6e6" text-anchor="end">百货商店</text>
+  <rect x="174.0" y="458" width="2.0" height="24" rx="6" fill="#ff3d8b"/><text x="186.0" y="476" font-size="18" font-weight="600" fill="#f4f2fb">-0.6%</text>
+  <text x="32" y="524" font-size="15" fill="#6f6d85">来源：美国人口普查局《预估月度零售贸易调查》，2026 年 12 月 16 日（季节调整）</text>
+</svg>

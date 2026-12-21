@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="564" viewBox="0 0 640 564" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="564" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="563" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">November 2026 sales vs a year earlier</text>
+  <text x="239.92000000000013" y="112" font-size="18" fill="#d9d6e6" text-anchor="end">Nonstore retailers</text>
+  <rect x="253.92000000000013" y="94" width="282.8" height="24" rx="6" fill="#ff3d8b"/><text x="546.7" y="112" font-size="18" font-weight="600" fill="#f4f2fb">11.7%</text>
+  <text x="239.92000000000013" y="164" font-size="18" fill="#d9d6e6" text-anchor="end">Sporting goods &amp; hobby</text>
+  <rect x="253.92000000000013" y="146" width="256.2" height="24" rx="6" fill="#ff3d8b"/><text x="520.2" y="164" font-size="18" font-weight="600" fill="#f4f2fb">10.6%</text>
+  <text x="239.92000000000013" y="216" font-size="18" fill="#d9d6e6" text-anchor="end">Electronics &amp; appliance</text>
+  <rect x="253.92000000000013" y="198" width="212.7" height="24" rx="6" fill="#ff3d8b"/><text x="476.6" y="216" font-size="18" font-weight="600" fill="#f4f2fb">8.8%</text>
+  <text x="239.92000000000013" y="268" font-size="18" fill="#d9d6e6" text-anchor="end">Miscellaneous stores</text>
+  <rect x="253.92000000000013" y="250" width="200.6" height="24" rx="6" fill="#ff3d8b"/><text x="464.6" y="268" font-size="18" font-weight="600" fill="#f4f2fb">8.3%</text>
+  <text x="239.92000000000013" y="320" font-size="18" fill="#d9d6e6" text-anchor="end">Clothing &amp; accessories</text>
+  <rect x="253.92000000000013" y="302" width="116.0" height="24" rx="6" fill="#ff3d8b"/><text x="380.0" y="320" font-size="18" font-weight="600" fill="#f4f2fb">4.8%</text>
+  <text x="239.92000000000013" y="372" font-size="18" fill="#d9d6e6" text-anchor="end">General merchandise</text>
+  <rect x="253.92000000000013" y="354" width="84.6" height="24" rx="6" fill="#ff3d8b"/><text x="348.5" y="372" font-size="18" font-weight="600" fill="#f4f2fb">3.5%</text>
+  <text x="239.92000000000013" y="424" font-size="18" fill="#d9d6e6" text-anchor="end">Furniture &amp; home</text>
+  <rect x="253.92000000000013" y="406" width="84.6" height="24" rx="6" fill="#ff3d8b"/><text x="348.5" y="424" font-size="18" font-weight="600" fill="#f4f2fb">3.5%</text>
+  <text x="239.92000000000013" y="476" font-size="18" fill="#d9d6e6" text-anchor="end">Department stores</text>
+  <rect x="253.92000000000013" y="458" width="2.0" height="24" rx="6" fill="#ff3d8b"/><text x="265.9" y="476" font-size="18" font-weight="600" fill="#f4f2fb">-0.6%</text>
+  <text x="32" y="524" font-size="15" fill="#6f6d85">Source: US Census Bureau, Advance Monthly Retail Trade Survey, Dec 16, 2026</text>
+  <text x="32" y="544" font-size="15" fill="#6f6d85">(seasonally adjusted)</text>
+</svg>
