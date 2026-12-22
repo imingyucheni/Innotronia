@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/?lang=zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/" />
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,6 +26,24 @@
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/in-house-team-vs-ecommerce-agency-cost-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/in-house-team-vs-ecommerce-agency-cost-guide.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/in-house-team-vs-ecommerce-agency-cost-guide.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/in-house-team-vs-ecommerce-agency-cost-guide.html" />
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/cyber-week-2026-on-time-delivery-fedex-ups-usps.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/cyber-week-2026-on-time-delivery-fedex-ups-usps.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/cyber-week-2026-on-time-delivery-fedex-ups-usps.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/cyber-week-2026-on-time-delivery-fedex-ups-usps.html" />
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://innotronia.com/insights/us-retail-sales-november-2026-nonstore-11-7-percent.html</loc>
