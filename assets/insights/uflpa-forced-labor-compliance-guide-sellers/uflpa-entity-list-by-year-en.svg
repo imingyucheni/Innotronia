@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="522" viewBox="0 0 640 522" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="522" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="521" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">UFLPA Entity List: entries by effective</text>
+  <text x="32" y="94" font-size="28" font-weight="700" fill="#f4f2fb">year</text>
+  <line x1="76" x2="612" y1="412.0" y2="412.0" stroke="#ffffff" stroke-opacity="0.16"/><text x="64" y="417.0" font-size="16" fill="#6f6d85" text-anchor="end">0</text>
+  <line x1="76" x2="612" y1="342.0" y2="342.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="347.0" font-size="16" fill="#6f6d85" text-anchor="end">20</text>
+  <line x1="76" x2="612" y1="272.0" y2="272.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="277.0" font-size="16" fill="#6f6d85" text-anchor="end">40</text>
+  <line x1="76" x2="612" y1="202.0" y2="202.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="207.0" font-size="16" fill="#6f6d85" text-anchor="end">60</text>
+  <line x1="76" x2="612" y1="132.0" y2="132.0" stroke="#ffffff" stroke-opacity="0.07"/><text x="64" y="137.0" font-size="16" fill="#6f6d85" text-anchor="end">80</text>
+  <rect x="97.6" y="321.0" width="60.0" height="91.0" rx="6" fill="#ff3d8b"/><text x="127.6" y="312.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">26</text>
+  <rect x="204.8" y="349.0" width="60.0" height="63.0" rx="6" fill="#ff3d8b"/><text x="234.8" y="340.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">18</text>
+  <rect x="312.0" y="156.5" width="60.0" height="255.5" rx="6" fill="#ff3d8b"/><text x="342.0" y="147.5" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">73</text>
+  <rect x="419.2" y="268.5" width="60.0" height="143.5" rx="6" fill="#ff3d8b"/><text x="449.2" y="259.5" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">41</text>
+  <rect x="526.4" y="230.0" width="60.0" height="182.0" rx="6" fill="#ff3d8b"/><text x="556.4" y="221.0" font-size="16" font-weight="600" fill="#f4f2fb" text-anchor="middle">52</text>
+  <text x="129.6" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">2022</text>
+  <text x="236.8" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">2023</text>
+  <text x="344.0" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">2024</text>
+  <text x="451.2" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">2025</text>
+  <text x="558.4" y="438" font-size="16" fill="#a3a1b8" text-anchor="middle">2026</text>
+  <text x="32" y="482" font-size="15" fill="#6f6d85">Calculation: our count of entries on DHS&#x27;s UFLPA Entity List page by</text>
+  <text x="32" y="502" font-size="15" fill="#6f6d85">effective date (accessed Dec 27, 2026)</text>
+</svg>
