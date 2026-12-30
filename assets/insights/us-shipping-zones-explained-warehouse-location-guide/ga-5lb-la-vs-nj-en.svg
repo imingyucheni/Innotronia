@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="870" viewBox="0 0 640 870" font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <rect width="640" height="870" rx="22" fill="#0e0e1a"/>
+  <rect x="0.5" y="0.5" width="639" height="869" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="32" y="58" font-size="28" font-weight="700" fill="#f4f2fb">5 lb USPS Ground Advantage, by ship-from</text>
+  <text x="32" y="94" font-size="28" font-weight="700" fill="#f4f2fb">location</text>
+  <rect x="32" y="120" width="14" height="14" rx="3" fill="#ff3d8b"/><text x="54" y="132" font-size="17" fill="#a3a1b8">From LA area (91748)</text>
+  <rect x="256.1600000000001" y="120" width="14" height="14" rx="3" fill="#8b6cff"/><text x="278.1600000000001" y="132" font-size="17" fill="#a3a1b8">From central NJ (08512)</text>
+  <text x="100.24000000000001" y="193" font-size="18" fill="#d9d6e6" text-anchor="end">LA</text>
+  <rect x="114.24000000000001" y="160" width="206.5" height="24" rx="6" fill="#ff3d8b"/><text x="330.7" y="178" font-size="18" font-weight="600" fill="#f4f2fb">$9.61</text>
+  <rect x="114.24000000000001" y="190" width="393.2" height="24" rx="6" fill="#8b6cff"/><text x="517.5" y="208" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <text x="100.24000000000001" y="275" font-size="18" fill="#d9d6e6" text-anchor="end">SF</text>
+  <rect x="114.24000000000001" y="242" width="232.3" height="24" rx="6" fill="#ff3d8b"/><text x="356.5" y="260" font-size="18" font-weight="600" fill="#f4f2fb">$10.81</text>
+  <rect x="114.24000000000001" y="272" width="393.2" height="24" rx="6" fill="#8b6cff"/><text x="517.5" y="290" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <text x="100.24000000000001" y="357" font-size="18" fill="#d9d6e6" text-anchor="end">Phoenix</text>
+  <rect x="114.24000000000001" y="324" width="232.3" height="24" rx="6" fill="#ff3d8b"/><text x="356.5" y="342" font-size="18" font-weight="600" fill="#f4f2fb">$10.81</text>
+  <rect x="114.24000000000001" y="354" width="393.2" height="24" rx="6" fill="#8b6cff"/><text x="517.5" y="372" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <text x="100.24000000000001" y="439" font-size="18" fill="#d9d6e6" text-anchor="end">Dallas</text>
+  <rect x="114.24000000000001" y="406" width="335.0" height="24" rx="6" fill="#ff3d8b"/><text x="459.2" y="424" font-size="18" font-weight="600" fill="#f4f2fb">$15.59</text>
+  <rect x="114.24000000000001" y="436" width="335.0" height="24" rx="6" fill="#8b6cff"/><text x="459.2" y="454" font-size="18" font-weight="600" fill="#f4f2fb">$15.59</text>
+  <text x="100.24000000000001" y="521" font-size="18" fill="#d9d6e6" text-anchor="end">Chicago</text>
+  <rect x="114.24000000000001" y="488" width="342.5" height="24" rx="6" fill="#ff3d8b"/><text x="466.8" y="506" font-size="18" font-weight="600" fill="#f4f2fb">$15.94</text>
+  <rect x="114.24000000000001" y="518" width="284.3" height="24" rx="6" fill="#8b6cff"/><text x="408.5" y="536" font-size="18" font-weight="600" fill="#f4f2fb">$13.23</text>
+  <text x="100.24000000000001" y="603" font-size="18" fill="#d9d6e6" text-anchor="end">Atlanta</text>
+  <rect x="114.24000000000001" y="570" width="393.2" height="24" rx="6" fill="#ff3d8b"/><text x="517.5" y="588" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <rect x="114.24000000000001" y="600" width="284.3" height="24" rx="6" fill="#8b6cff"/><text x="408.5" y="618" font-size="18" font-weight="600" fill="#f4f2fb">$13.23</text>
+  <text x="100.24000000000001" y="685" font-size="18" fill="#d9d6e6" text-anchor="end">Miami</text>
+  <rect x="114.24000000000001" y="652" width="393.2" height="24" rx="6" fill="#ff3d8b"/><text x="517.5" y="670" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <rect x="114.24000000000001" y="682" width="335.0" height="24" rx="6" fill="#8b6cff"/><text x="459.2" y="700" font-size="18" font-weight="600" fill="#f4f2fb">$15.59</text>
+  <text x="100.24000000000001" y="767" font-size="18" fill="#d9d6e6" text-anchor="end">NYC</text>
+  <rect x="114.24000000000001" y="734" width="393.2" height="24" rx="6" fill="#ff3d8b"/><text x="517.5" y="752" font-size="18" font-weight="600" fill="#f4f2fb">$18.30</text>
+  <rect x="114.24000000000001" y="764" width="207.6" height="24" rx="6" fill="#8b6cff"/><text x="331.8" y="782" font-size="18" font-weight="600" fill="#f4f2fb">$9.66</text>
+  <text x="32" y="830" font-size="15" fill="#6f6d85">USPS Postal Explorer, proposed Jan 17, 2027 commercial prices (file of Dec 22,</text>
+  <text x="32" y="850" font-size="15" fill="#6f6d85">2026); zones from USPS Domestic Zone Chart (Dec 30, 2026)</text>
+</svg>
