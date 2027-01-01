@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/?lang=zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/" />
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,6 +26,24 @@
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/amazon-brand-analytics-search-query-performance-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/amazon-brand-analytics-search-query-performance-guide.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/amazon-brand-analytics-search-query-performance-guide.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/amazon-brand-analytics-search-query-performance-guide.html" />
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://innotronia.com/insights/red-dye-3-food-additive-bans-january-2027-california-fda.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://innotronia.com/insights/red-dye-3-food-additive-bans-january-2027-california-fda.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://innotronia.com/insights/red-dye-3-food-additive-bans-january-2027-california-fda.html?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innotronia.com/insights/red-dye-3-food-additive-bans-january-2027-california-fda.html" />
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://innotronia.com/insights/tiktok-shop-holiday-2026-category-winners-toys-beauty.html</loc>
